@@ -1,4 +1,4 @@
-![Augmentation in action](https://github.com/patrickattie1/AR-SogebelEvent/blob/master/PhotosScreenPrint/SogebelEvent.mp4)You will find below the images and a video of the running application.
+You will find below the images and a video of the running application.
 
 It is actually very simple as it display a video when the target image is presented to the camera.
 
