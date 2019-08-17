@@ -8,4 +8,6 @@ In this case, the application is run from the desktop and the target image is pr
 ![Start Screen](https://github.com/patrickattie1/AR-SogebelEvent/blob/master/PhotosScreenPrint/Capture1.PNG)
 
 ## **After clicking on "DEMARRER" (System ready for augmentation)**
-![Start Screen](https://github.com/patrickattie1/AR-SogebelEvent/blob/master/PhotosScreenPrint/Capture2.PNG) (https://vimeo.com/354420819)
+![Start Screen](https://github.com/patrickattie1/AR-SogebelEvent/blob/master/PhotosScreenPrint/Capture2.PNG)
+
+Click here to see the augmentation in action!
