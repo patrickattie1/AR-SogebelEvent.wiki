@@ -1,4 +1,4 @@
-You will find below the images and a video of the running application.
+![Augmentation in action](https://github.com/patrickattie1/AR-SogebelEvent/blob/master/PhotosScreenPrint/SogebelEvent.mp4)You will find below the images and a video of the running application.
 
 It is actually very simple as it display a video when the target image is presented to the camera.
 
@@ -11,4 +11,4 @@ In this case, the application is run from the desktop and the target image is pr
 ![Start Screen](https://github.com/patrickattie1/AR-SogebelEvent/blob/master/PhotosScreenPrint/Capture2.PNG)
 
 ## **Augmentation in Action**
-![Start Screen](https://github.com/patrickattie1/AR-SogebelEvent/blob/master/PhotosScreenPrint/Capture2.PNG)
+![Augmentation in Action](https://github.com/patrickattie1/AR-SogebelEvent/blob/master/PhotosScreenPrint/SogebelEvent.mp4)
