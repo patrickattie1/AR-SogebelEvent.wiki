@@ -1,0 +1,8 @@
+You will find below the images and a video of the running application.
+
+It is actually very simple as it display a video when the target image is presented to the camera.
+
+In this case, the application is run from the desktop and the target image is presented to the desktop's camera using a tablet device.
+
+**## Start Screen**
+
