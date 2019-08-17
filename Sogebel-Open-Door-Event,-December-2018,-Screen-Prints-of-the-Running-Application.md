@@ -11,6 +11,4 @@ In this case, the application is run from the desktop and the target image is pr
 ![Start Screen](https://github.com/patrickattie1/AR-SogebelEvent/blob/master/PhotosScreenPrint/Capture2.PNG)
 
 ## **Augmentation in Action**
-![Augmentation in Action](https://github.com/patrickattie1/AR-SogebelEvent/blob/master/PhotosScreenPrint/Capture2.PNG)(https://vimeo.com/354420819)
-
-[![Alt text](https://img.youtube.com/vi/VID/0.jpg)](https://www.youtube.com/watch?v=VID)
+![Augmentation in Action][Augmentation in action]((https://vimeo.com/354420819))
