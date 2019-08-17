@@ -9,3 +9,6 @@ In this case, the application is run from the desktop and the target image is pr
 
 ## **After clicking on "DEMARRER" (System ready for augmentation)**
 ![Start Screen](https://github.com/patrickattie1/AR-SogebelEvent/blob/master/PhotosScreenPrint/Capture2.PNG)
+
+## **Augmentation in Action**
+![Start Screen](https://github.com/patrickattie1/AR-SogebelEvent/blob/master/PhotosScreenPrint/Capture2.PNG)
